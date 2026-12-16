@@ -1,7 +1,7 @@
 # Vincent Thorin
 ### GIS · Cartography · Spatial analysis
 
-- MSc in Geomatics (SIGMA, Toulouse)
+- MSc in Geomatics (SIGMA, Toulouse, France)
 
 - GIS & cartography analyst with a background in land surveying.
 
